@@ -1,0 +1,8 @@
+title: ИИ-агент: АрхиДетектив
+description: сайт для распознавания артефактов по фото
+
+theme: jekyll-theme-merlot
+
+show_downloads: false
+github:
+  is_project_page: false
